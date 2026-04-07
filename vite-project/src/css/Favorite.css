@@ -1,0 +1,16 @@
+.favorites-empty {
+  text-align: center;
+  padding: 50px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.favorites-empty h2 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.favorites-empty p {
+  color: #777;
+}
